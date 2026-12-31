@@ -1,0 +1,95 @@
+[size=5][b]Vigil Ranger Armor[/b][/size]
+[i]A ranger armor that grows with you: find a dead ranger's duster near Goodsprings, then rebuild it at the workbench, tier by tier, into endgame riot gear.[/i]
+
+[size=4][b]Why[/b][/size]
+The best ranger armor in New Vegas is locked behind the DLCs, and you usually replace it instead of growing into it. This is one armor for a whole playthrough. It starts as a worn-out duster, each upgrade costs the previous tier plus materials and Repair skill, and the last version holds its own against Elite Riot Gear.
+
+[size=4][b]Features[/b][/size]
+[list]
+[*][b]Five tiers, one armor.[/b] Two duster stages, then three armor stages with matching helmets. Every tier has its own look and stats.
+[*][b]A short quest, "Old Habits".[/b] Ranger Holloway's log sends you after his old gear, then follows your upgrades up to the Wild Card.
+[*][b]Workbench upgrades.[/b] All recipes sit in their own "Ranger Armor" category and need nothing but Repair and materials.
+[*][b]Four wearable DLC trinkets.[/b] One hidden in each story DLC. All are visible when worn and can be worn together.
+[*][b]Royal Flush.[/b] A final set that merges the Wild Card armor, its helmet and all four trinkets.
+[*][b]Sensible repairs.[/b] Each tier can be repaired with fitting vanilla and DLC armor (dusters, ranger armor, combat armor, riot gear).
+[/list]
+
+[size=4][b]Tiers[/b][/size]
+[list]
+[*][b]Retired Ranger Duster[/b] - DT 4, weight 8. +1 PER, +1 STR, +1 LCK. Comes with a Weathered Ranger Hat (DT 1, +1 LCK) and a Dust Scarf and Shades (+1 PER).
+[*][b]Retired Ranger Duster, Vested[/b] - DT 10, weight 14. +1 PER, +1 LCK.
+[*][b]Vigil Ranger Armor[/b] - DT 15, weight 20. +5 AP, +5 Rad Resistance. Helmet: DT 3, +5 Rad Resistance.
+[*][b]Reinforced[/b] - DT 19, weight 21. +8 AP, +3 Crit Chance, +10 Rad Resistance. Helmet: DT 4, +1 PER, +5 Rad Resistance.
+[*][b]Wild Card[/b] - DT 25, weight 22. +10 AP, +1 AGL, +1 LCK, +5 Crit Chance, +15 Rad Resistance, +5% speed. Helmet: DT 7, +1 PER, +1 LCK, +10 Rad Resistance.
+[*][b]Royal Flush[/b] - DT 28, weight 23. +20 AP, +1 AGL, +2 LCK, +10 Crit Chance, +15 Rad Resistance, +25 Poison Resistance, +10% speed, +10 carry weight, +25 health, 1 HP/s regeneration, +5% damage, +5% critical damage. Helmet: DT 7, +1 PER, +1 LCK, +1 AGL, +10 AP, +10 Rad Resistance, +20% speed while crouched.
+[/list]
+
+[size=4][b]Recipes[/b][/size]
+Workbench > Ranger Armor. Each recipe also uses up the previous tier.
+[list]
+[*][b]Duster, Vested[/b] (Repair 25): Ranger Vest, 2 Leather Belt, 2 Duct Tape
+[*][b]Vigil Ranger Armor[/b] (Repair 45): Ranger Armor Plates, 2 Scrap Metal, 1 Wonderglue
+[*][b]Armor, Reinforced[/b] (Repair 65): Combat Armor, 2 Wonderglue, 1 Sensor Module, 2 Leather Belt
+[*][b]Helmet, Reinforced[/b] (Repair 65): 1 Sensor Module, 2 Scrap Electronics, 1 Wonderglue
+[*][b]Armor, Wild Card[/b] (Repair 85): Combat Armor, Reinforced, 2 Fission Battery, 2 Sensor Module, 2 Conductor
+[*][b]Helmet, Wild Card[/b] (Repair 85): 1 Fission Battery, 1 Sensor Module, 1 Conductor, 2 Duct Tape
+[*][b]Royal Flush[/b] (Repair 90): Wild Card armor and helmet, all four trinkets (the monocle must be Stealth-Linked), 2 Wonderglue. Makes both pieces.
+[/list]
+
+[size=4][b]Where to find it (spoilers)[/b][/size]
+[spoiler][list]
+[*][b]Duster, hat, scarf and Holloway's Log:[/b] on Ranger Holloway's body, just east of the road from Goodsprings to Primm.
+[*][b]Ranger Vest:[/b] on the floor of a burned-out house in Primm, south of the Bison Steve.
+[*][b]Ranger Armor Plates and the first helmet:[/b] on a corner desk in Broc Flower Cave, by the Ratslayer.
+[*][b]Gilded Sierra Madre Chip[/b] (+1 LCK, +5 Crit Chance, +25 Poison Resistance, DT 1): Dead Money, in the Sierra Madre vault, on the desk by the main terminal.
+[*][b]Joshua's Bible[/b] (1 HP/s regeneration, +25 health, +5% critical damage): Honest Hearts, Angel Cave, on Joshua's workbench.
+[*][b]Mobius Monocle[/b] (+10 AP, +1 AGL): Old World Blues, in the Think Tank, on the table with the sensor modules. Carry it together with the Stealth Suit Mk II and it becomes Stealth-Linked, adding +20% speed while crouched. You keep the suit.
+[*][b]Ulysses' Courier Tag[/b] (+10 AP, +10 carry weight, +5% speed, +5% damage, DT 2): Lonesome Road, on an end table just outside the Hopeville Missile Silo.
+[/list][/spoiler]
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*]Fallout: New Vegas with [b]Dead Money, Honest Hearts, Old World Blues and Lonesome Road[/b]
+[*][url=https://www.nexusmods.com/newvegas/mods/70319]Physically Based Rangers[/url]. The later tiers read some of its textures, so they will look broken without it.
+[/list]
+No script extender needed.
+
+[size=4][b]Installation[/b][/size]
+Install Physically Based Rangers, then install this with your mod manager (MO2 / Vortex), or extract the archive into your Data folder. Enable [b]VigilRangerArmor.esp[/b].
+
+[size=4][b]Compatibility[/b][/size]
+[list]
+[*]Adds new items only. No vanilla armor is changed.
+[*]Places a few objects by the Goodsprings to Primm road, in Primm, in Broc Flower Cave and in one spot per story DLC. Those places keep their vanilla settings.
+[*]If you use a mod that changes the lighting in Broc Flower Cave, load it after this one.
+[/list]
+
+[size=4][b]Known limitations[/b][/size]
+[list]
+[*]The trinkets, the Royal Flush set and the Wild Card's vest and tie were fitted to the male body. The five tiers have female versions, but the Wild Card's has no vest and tie.
+[*]The trinkets are shaped around the Wild Card armor. On other outfits they may float or clip.
+[*]Take the old tier off before you upgrade it. Crafting while wearing the piece being used up can crash with some crafting tweaks.
+[*]Dropped armor and helmets use simpler models that don't match the worn look exactly.
+[/list]
+
+[size=4][b]Uninstalling[/b][/size]
+This mod adds a quest and placed objects, so removing it mid-playthrough isn't recommended. Go back to a save from before you installed it.
+
+[size=4][b]Credits[/b][/size]
+This armor is built from the work of these authors, used with their permission. Please endorse the originals.
+[list]
+[*][b]TotallyNotToastyFresh[/b] (creator) and [b]Balebandr0[/b] (New Vegas port) - [url=https://www.nexusmods.com/newvegas/mods/70319]Physically Based Rangers[/url]: the armor and helmets from Vigil Ranger Armor up to Royal Flush
+[*][b]MonoAccipiter[/b] and [b]darthbdaman[/b] - [url=https://www.nexusmods.com/newvegas/mods/61390]ADAM Reborn[/url]: gloves, dropped-item models and textures
+[*][b]EmeraldReign[/b], [b]Weijiesen[/b] and [b]VT08[/b] - [url=https://www.nexusmods.com/newvegas/mods/43192]ADAM - A Definitive Armor Mod[/url], which ADAM Reborn continues
+[*][b]JaySuS[/b] - [url=https://www.nexusmods.com/newvegas/mods/36154]JaySuS Rogue Ranger Coats[/url]: the duster
+[*][b]ValHalPal[/b] - [url=https://www.nexusmods.com/newvegas/mods/98505]Gunslinger Duster[/url] (hat, scarf, neck gaiter), [url=https://www.nexusmods.com/newvegas/mods/96626]Tactical Ranger Armor[/url] (vest) and [url=https://www.nexusmods.com/newvegas/mods/94104]Wanderer Riot Armor[/url] (fur collar)
+[*][b]pommymax[/b] - [url=https://www.nexusmods.com/newvegas/mods/67866]PM's HD Ranger Outfits[/url]: duster trousers
+[*][b]ExoticRPGs[/b] - [url=https://www.nexusmods.com/newvegas/mods/64806]Desert Ranger Combat Armor Re-Deserted[/url]: desert ranger textures
+[*][b]Antistar (Joseph Lollback)[/b] - [url=https://www.nexusmods.com/newvegas/mods/36152]Dragonskin Tactical Outfit[/url]: Reinforced and Wild Card gloves
+[*][b]Qwib[/b] - [url=https://www.nexusmods.com/newvegas/mods/94643]The Long Road Ahead[/url]: the platinum chip necklace
+[*][b]The One True Overlord[/b] - [url=https://www.nexusmods.com/newvegas/mods/83803]Reforged Platinum Chip[/url]: the chip design
+[*][b]quicksilver500[/b] - [url=https://www.nexusmods.com/newvegas/mods/64712]Courier Ranger Armor[/url], and the author of its [url=https://www.nexusmods.com/newvegas/mods/75951]ADAM retexture[/url]: the "06" throat plate and the cracked visor
+[*][b]Heavenskain[/b] - [url=https://www.nexusmods.com/newvegas/mods/100313]The Crusader[/url]: the Bible
+[*][b]Dae[/b], with EVE effects by [b]Weijiesen[/b] - [url=https://www.nexusmods.com/newvegas/mods/42756]Colossus T49xv[/url]: the monocle's lenses and reticle
+[*][b]Bethesda Game Studios[/b] and [b]Obsidian Entertainment[/b] - Fallout: New Vegas
+[/list]
